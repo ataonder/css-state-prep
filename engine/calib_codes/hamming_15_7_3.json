@@ -1,0 +1,26 @@
+{
+ "name": "Hamming [[15,7,3]]",
+ "n": 15,
+ "k": 7,
+ "d": 3,
+ "hx": [
+  "101010101010101",
+  "011001100110011",
+  "000111100001111",
+  "000000011111111"
+ ],
+ "hz": [
+  "101010101010101",
+  "011001100110011",
+  "000111100001111",
+  "000000011111111"
+ ],
+ "source": "constructed in engine/codes_builtin.py",
+ "published_best": {
+  "cnot": 22,
+  "depth": null,
+  "ref": "Gulebay, Zenodo 10.5281/zenodo.24938991 (Dec 2026), Tables 5 and 8"
+ },
+ "confidence": "high (standard construction)",
+ "notes": "proven optimal in the H-then-CNOT model"
+}

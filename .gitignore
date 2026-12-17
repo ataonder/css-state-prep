@@ -1,0 +1,10 @@
+engine/build/
+engine/work/
+engine/logs/
+engine/calib_results/
+engine/qr47/runs/
+engine/qr47/lo/
+engine/qr47/logs/
+engine/qr47/localopt
+__pycache__/
+*.pyc

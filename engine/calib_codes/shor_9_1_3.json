@@ -1,0 +1,26 @@
+{
+ "name": "Shor [[9,1,3]]",
+ "n": 9,
+ "k": 1,
+ "d": 3,
+ "hx": [
+  "111111000",
+  "000111111"
+ ],
+ "hz": [
+  "110000000",
+  "011000000",
+  "000110000",
+  "000011000",
+  "000000110",
+  "000000011"
+ ],
+ "source": "constructed in engine/codes_builtin.py",
+ "published_best": {
+  "cnot": 8,
+  "depth": null,
+  "ref": "Gulebay, Zenodo 10.5281/zenodo.24938991 (Dec 2026), Tables 5 and 8"
+ },
+ "confidence": "high (standard construction)",
+ "notes": "proven optimal in the H-then-CNOT model; |+_L> optimum 6"
+}

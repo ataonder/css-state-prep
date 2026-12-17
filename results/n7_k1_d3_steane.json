@@ -1,0 +1,1 @@
+{"code": "n7_k1_d3_steane.json", "state": "zero", "n": 7, "r": 3, "plus": [2, 3, 5], "layers": [[[2, 4], [5, 1], [3, 0]], [[2, 0], [5, 6], [3, 1]], [[0, 6], [5, 2]]], "cnot": 8, "depth": 3, "checks": {"gf2": true, "stim": true}, "seconds": 0.0, "method": "reverse beam search (engine/cssprep.cpp), side=primal W=2000 x=0.7 L=6 seed=1 sigma=0 lam=0 mode=auto", "total_seconds": 0.1}

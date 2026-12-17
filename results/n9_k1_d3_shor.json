@@ -1,0 +1,1 @@
+{"code": "n9_k1_d3_shor.json", "state": "zero", "n": 9, "r": 2, "plus": [2, 4], "layers": [[[4, 8], [2, 0]], [[2, 8], [4, 3]], [[2, 1], [8, 7], [4, 5]], [[7, 6]]], "cnot": 8, "depth": 4, "checks": {"gf2": true, "stim": true}, "seconds": 0.0, "method": "reverse beam search (engine/cssprep.cpp), side=primal W=2000 x=0.6 L=6 seed=1 sigma=0 lam=0 mode=auto", "total_seconds": 0.1}
