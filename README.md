@@ -1,5 +1,7 @@
 # css-state-prep
 
+*Türkçe özet: [README.tr.md](README.tr.md)*
+
 > **AI-use statement.** This is human-navigated AI science. The search engine, the code definitions, the
 > circuits and this documentation were produced by Claude AI agents (Anthropic; Claude Fable 5.2 and
 > Claude Sonnet 5.5, run in Claude Code) under the direction of Ata Önder, who chose the problem, set the
